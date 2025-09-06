@@ -1,7 +1,7 @@
 # ATM Machine Simulator
 
-This is a simple **ATM machine simulator** written in **C++**.  
-It demonstrates the use of **Object-Oriented Programming (OOP)** concepts such as classes, member functions, and encapsulation.
+This is an **ATM machine simulator** written in **C++**.  
+It demonstrates the use of **Object-Oriented Programming (OOP)** concepts.
 
 ## Features
 - **PIN verification** with 3 attempts  
